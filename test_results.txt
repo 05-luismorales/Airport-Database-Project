@@ -1,0 +1,396 @@
+
+======================================================================
+QUERY 1: Scheduled Flights
+======================================================================
+flight_id | airline_name       | origin | destination | date       | departure_time | terminal_name | gate_name
+----------+--------------------+--------+-------------+------------+----------------+---------------+----------
+1         | American Airlines  | BTR    | DFW         | 2026-12-01 | 06:00          | Terminal A    | A1       
+2         | Southwest Airlines | BTR    | ORD         | 2026-12-01 | 09:00          | Terminal A    | A2       
+3         | Delta Air Lines    | BTR    | MCO         | 2026-12-01 | 12:00          | Terminal A    | A3       
+4         | American Airlines  | BTR    | ATL         | 2026-12-01 | 15:00          | Terminal A    | A4       
+6         | American Airlines  | BTR    | CLT         | 2026-12-02 | 06:00          | Terminal B    | B1       
+7         | JetBlue Airways    | BTR    | MIA         | 2026-12-02 | 09:00          | Terminal B    | B2       
+8         | United Airlines    | BTR    | DEN         | 2026-12-02 | 12:00          | Terminal B    | B3       
+9         | Delta Air Lines    | BTR    | MCO         | 2026-12-02 | 15:00          | Terminal B    | B4       
+10        | American Airlines  | BTR    | CLT         | 2026-12-02 | 18:00          | Terminal B    | B5       
+11        | United Airlines    | BTR    | IAH         | 2026-12-03 | 06:00          | Terminal A    | A1       
+12        | United Airlines    | BTR    | ATL         | 2026-12-03 | 09:00          | Terminal A    | A2       
+13        | JetBlue Airways    | BTR    | IAH         | 2026-12-03 | 12:00          | Terminal A    | A3       
+14        | JetBlue Airways    | BTR    | DFW         | 2026-12-03 | 15:00          | Terminal A    | A4       
+15        | United Airlines    | BTR    | MIA         | 2026-12-03 | 18:00          | Terminal A    | A5       
+17        | Southwest Airlines | BTR    | MCO         | 2026-12-04 | 09:00          | Terminal B    | B2       
+18        | JetBlue Airways    | BTR    | JFK         | 2026-12-04 | 12:00          | Terminal B    | B3       
+19        | Delta Air Lines    | BTR    | MIA         | 2026-12-04 | 15:00          | Terminal B    | B4       
+22        | JetBlue Airways    | BTR    | ORD         | 2026-12-05 | 09:00          | Terminal A    | A2       
+23        | Delta Air Lines    | BTR    | MCO         | 2026-12-05 | 12:00          | Terminal A    | A3       
+25        | American Airlines  | BTR    | JFK         | 2026-12-05 | 18:00          | Terminal A    | A5       
+26        | JetBlue Airways    | BTR    | ORD         | 2026-12-06 | 06:00          | Terminal B    | B1       
+29        | JetBlue Airways    | BTR    | MIA         | 2026-12-06 | 15:00          | Terminal B    | B4       
+30        | United Airlines    | BTR    | CLT         | 2026-12-06 | 18:00          | Terminal B    | B5       
+32        | Southwest Airlines | BTR    | JFK         | 2026-12-07 | 09:00          | Terminal A    | A2       
+33        | United Airlines    | BTR    | ORD         | 2026-12-07 | 12:00          | Terminal A    | A3       
+34        | American Airlines  | BTR    | CLT         | 2026-12-07 | 15:00          | Terminal A    | A4       
+35        | United Airlines    | BTR    | ATL         | 2026-12-07 | 18:00          | Terminal A    | A5       
+36        | Delta Air Lines    | BTR    | ORD         | 2026-12-08 | 06:00          | Terminal B    | B1       
+38        | United Airlines    | BTR    | MIA         | 2026-12-08 | 12:00          | Terminal B    | B3       
+39        | American Airlines  | BTR    | CLT         | 2026-12-08 | 15:00          | Terminal B    | B4       
+40        | Southwest Airlines | BTR    | MIA         | 2026-12-08 | 18:00          | Terminal B    | B5       
+41        | JetBlue Airways    | BTR    | DFW         | 2026-12-09 | 06:00          | Terminal A    | A1       
+42        | Southwest Airlines | BTR    | LAX         | 2026-12-09 | 09:00          | Terminal A    | A2       
+43        | United Airlines    | BTR    | DFW         | 2026-12-09 | 12:00          | Terminal A    | A3       
+44        | Delta Air Lines    | BTR    | DFW         | 2026-12-09 | 15:00          | Terminal A    | A4       
+45        | American Airlines  | BTR    | MIA         | 2026-12-09 | 18:00          | Terminal A    | A5       
+46        | Delta Air Lines    | BTR    | MIA         | 2026-12-10 | 06:00          | Terminal B    | B1       
+47        | American Airlines  | BTR    | MCO         | 2026-12-10 | 09:00          | Terminal B    | B2       
+48        | Delta Air Lines    | BTR    | MCO         | 2026-12-10 | 12:00          | Terminal B    | B3       
+50        | Delta Air Lines    | BTR    | ORD         | 2026-12-10 | 18:00          | Terminal B    | B5       
+
+Total rows returned: 40
+
+
+======================================================================
+QUERY 2: Passenger List and Assigned Seats
+======================================================================
+flight_id | passenger_name     | seat | reservation_status
+----------+--------------------+------+-------------------
+1         | Charlotte Garcia   | 1A   | Confirmed         
+1         | Ethan Taylor       | 1B   | Confirmed         
+1         | Daniel Moore       | 1C   | Confirmed         
+2         | Daniel Taylor      | 1A   | Confirmed         
+2         | Olivia Jones       | 1B   | Confirmed         
+2         | William Garcia     | 1C   | Confirmed         
+2         | Daniel Moore       | 1D   | Confirmed         
+2         | Michael Moore      | 1E   | Confirmed         
+2         | Emma Miller        | 1F   | Confirmed         
+3         | Charlotte Smith    | 1A   | Confirmed         
+3         | Ava Garcia         | 1B   | Confirmed         
+3         | James Davis        | 1C   | Confirmed         
+3         | Ethan Martin       | 1D   | Confirmed         
+3         | David Brown        | 1E   | Confirmed         
+3         | Olivia Thomas      | 1F   | Confirmed         
+4         | Noah Taylor        | 1A   | Confirmed         
+4         | William Wilson     | 1B   | Confirmed         
+5         | Emma Taylor        | 1A   | Confirmed         
+5         | Michael Johnson    | 1B   | Confirmed         
+5         | William Brown      | 1C   | Confirmed         
+6         | Olivia Garcia      | 1A   | Confirmed         
+6         | David Brown        | 1B   | Confirmed         
+6         | Lucas Davis        | 1C   | Confirmed         
+6         | Noah Williams      | 1D   | Confirmed         
+7         | Mia Garcia         | 1A   | Confirmed         
+7         | Daniel Taylor      | 1B   | Confirmed         
+7         | Charlotte Smith    | 1C   | Confirmed         
+7         | James Johnson      | 1D   | Confirmed         
+7         | Isabella Anderson  | 1E   | Confirmed         
+8         | Lucas Taylor       | 1A   | Confirmed         
+8         | Michael Miller     | 1B   | Confirmed         
+8         | Lucas Davis        | 1C   | Confirmed         
+9         | David Johnson      | 1A   | Confirmed         
+9         | Mia Jackson        | 1B   | Confirmed         
+9         | Mia Garcia         | 1C   | Confirmed         
+9         | Noah Williams      | 1D   | Confirmed         
+9         | David Williams     | 1E   | Confirmed         
+10        | David Thomas       | 1A   | Confirmed         
+10        | Lucas Jackson      | 1B   | Confirmed         
+10        | Emma Thomas        | 1C   | Confirmed         
+10        | David Davis        | 1D   | Confirmed         
+10        | William Jones      | 1E   | Confirmed         
+10        | Noah Jackson       | 1F   | Confirmed         
+11        | Ethan Jackson      | 1A   | Confirmed         
+11        | Isabella Wilson    | 1B   | Confirmed         
+11        | Isabella Williams  | 1C   | Confirmed         
+11        | Ava Jones          | 1D   | Confirmed         
+12        | William Jones      | 1A   | Confirmed         
+12        | Michael Johnson    | 1B   | Confirmed         
+13        | James Anderson     | 1A   | Confirmed         
+13        | Noah Taylor        | 1B   | Confirmed         
+13        | Charlotte Miller   | 1C   | Confirmed         
+13        | Ethan Taylor       | 1D   | Confirmed         
+13        | Lucas Williams     | 1E   | Confirmed         
+14        | Daniel Moore       | 1A   | Confirmed         
+14        | Isabella Moore     | 1B   | Confirmed         
+14        | William Smith      | 1C   | Confirmed         
+14        | Ava Wilson         | 1D   | Confirmed         
+15        | Noah Jones         | 1A   | Confirmed         
+15        | Olivia Miller      | 1B   | Confirmed         
+15        | David Smith        | 1C   | Confirmed         
+15        | Isabella Thomas    | 1D   | Confirmed         
+15        | William Brown      | 1E   | Confirmed         
+17        | Ethan Moore        | 1A   | Confirmed         
+17        | Daniel Garcia      | 1B   | Confirmed         
+17        | Mia Thomas         | 1C   | Confirmed         
+17        | Isabella Wilson    | 1D   | Confirmed         
+17        | Emma Jackson       | 1E   | Confirmed         
+17        | Sophia Davis       | 1F   | Confirmed         
+18        | David Thomas       | 1A   | Confirmed         
+18        | David Brown        | 1B   | Confirmed         
+18        | Michael Jackson    | 1C   | Confirmed         
+19        | Ethan Moore        | 1A   | Confirmed         
+19        | Michael Jackson    | 1B   | Confirmed         
+19        | Michael Smith      | 1C   | Confirmed         
+19        | William Jones      | 1D   | Confirmed         
+19        | Mia Jackson        | 1E   | Confirmed         
+19        | Charlotte Smith    | 1F   | Confirmed         
+19        | Daniel Anderson    | 2A   | Confirmed         
+21        | David Thomas       | 1A   | Confirmed         
+21        | James Anderson     | 1B   | Confirmed         
+21        | Ava Jones          | 1C   | Confirmed         
+21        | James Anderson     | 1D   | Confirmed         
+21        | Olivia Miller      | 1E   | Confirmed         
+21        | Charlotte Williams | 1F   | Confirmed         
+22        | Ava Anderson       | 1A   | Confirmed         
+22        | Mia Johnson        | 1B   | Confirmed         
+22        | Ava Garcia         | 1C   | Confirmed         
+22        | Ethan Martin       | 1D   | Confirmed         
+22        | Ethan Anderson     | 1E   | Confirmed         
+22        | Michael Smith      | 1F   | Confirmed         
+22        | Mia Moore          | 2A   | Confirmed         
+22        | Sophia Smith       | 2B   | Confirmed         
+22        | Michael Thomas     | 2C   | Confirmed         
+23        | Michael Moore      | 1A   | Confirmed         
+23        | Sophia Jackson     | 1B   | Confirmed         
+23        | William Garcia     | 1C   | Confirmed         
+23        | Emma Jackson       | 1D   | Confirmed         
+23        | Charlotte Martin   | 1E   | Confirmed         
+23        | Emma Taylor        | 1F   | Confirmed         
+23        | Michael Martin     | 2A   | Confirmed         
+24        | Emma Johnson       | 1A   | Confirmed         
+24        | Emma Jackson       | 1B   | Confirmed         
+24        | Ava Anderson       | 1C   | Confirmed         
+24        | Noah Anderson      | 1D   | Confirmed         
+25        | Sophia Moore       | 1A   | Confirmed         
+25        | Noah Williams      | 1B   | Confirmed         
+25        | Emma Jackson       | 1C   | Confirmed         
+25        | Noah Taylor        | 1D   | Confirmed         
+25        | Noah Jackson       | 1E   | Confirmed         
+25        | Noah Taylor        | 1F   | Confirmed         
+25        | Daniel Thomas      | 2A   | Confirmed         
+25        | Ava Davis          | 2B   | Confirmed         
+25        | Charlotte Martin   | 2C   | Confirmed         
+25        | William Miller     | 2D   | Confirmed         
+25        | Daniel Garcia      | 2E   | Confirmed         
+25        | William Garcia     | 2F   | Confirmed         
+26        | Noah Jones         | 1A   | Confirmed         
+26        | Noah Moore         | 1B   | Confirmed         
+27        | Michael Miller     | 1A   | Confirmed         
+27        | James Johnson      | 1B   | Confirmed         
+27        | David Brown        | 1C   | Confirmed         
+27        | William Brown      | 1D   | Confirmed         
+27        | Lucas Martin       | 1E   | Confirmed         
+28        | Charlotte Martin   | 1A   | Confirmed         
+28        | Ethan Taylor       | 1B   | Confirmed         
+28        | Michael Moore      | 1C   | Confirmed         
+28        | Sophia Smith       | 1D   | Confirmed         
+28        | Michael Johnson    | 1E   | Confirmed         
+28        | Daniel Thomas      | 1F   | Confirmed         
+29        | William Miller     | 1A   | Confirmed         
+29        | William Wilson     | 1B   | Confirmed         
+29        | Mia Thomas         | 1C   | Confirmed         
+29        | Ethan Brown        | 1D   | Confirmed         
+29        | Sophia Jones       | 1E   | Confirmed         
+30        | David Jackson      | 1A   | Confirmed         
+30        | James Wilson       | 1B   | Confirmed         
+30        | Charlotte Brown    | 1C   | Confirmed         
+30        | Noah Williams      | 1D   | Confirmed         
+30        | Sophia Johnson     | 1E   | Confirmed         
+30        | Michael Moore      | 1F   | Confirmed         
+30        | William Jones      | 2A   | Confirmed         
+30        | Lucas Taylor       | 2B   | Confirmed         
+31        | William Wilson     | 1A   | Confirmed         
+31        | William Garcia     | 1B   | Confirmed         
+31        | Lucas Brown        | 1C   | Confirmed         
+31        | Noah Anderson      | 1D   | Confirmed         
+31        | William Thomas     | 1E   | Confirmed         
+32        | Noah Wilson        | 1A   | Confirmed         
+32        | James Anderson     | 1B   | Confirmed         
+32        | Lucas Garcia       | 1C   | Confirmed         
+33        | Lucas Johnson      | 1A   | Confirmed         
+33        | William Smith      | 1B   | Confirmed         
+33        | Noah Taylor        | 1C   | Confirmed         
+33        | Emma Johnson       | 1D   | Confirmed         
+34        | Isabella Wilson    | 1A   | Confirmed         
+34        | Charlotte Smith    | 1B   | Confirmed         
+34        | Ava Davis          | 1C   | Confirmed         
+34        | Noah Anderson      | 1D   | Confirmed         
+34        | Noah Anderson      | 1E   | Confirmed         
+34        | Mia Jackson        | 1F   | Confirmed         
+34        | Michael Williams   | 2A   | Confirmed         
+34        | David Thomas       | 2B   | Confirmed         
+35        | Daniel Jackson     | 1A   | Confirmed         
+35        | David Moore        | 1B   | Confirmed         
+35        | Sophia Williams    | 1C   | Confirmed         
+36        | Sophia Johnson     | 1A   | Confirmed         
+36        | Ava Anderson       | 1B   | Confirmed         
+36        | William Smith      | 1C   | Confirmed         
+36        | Isabella Johnson   | 1D   | Confirmed         
+36        | David Smith        | 1E   | Confirmed         
+36        | Noah Taylor        | 1F   | Confirmed         
+37        | Daniel Garcia      | 1A   | Confirmed         
+37        | Charlotte Martin   | 1B   | Confirmed         
+37        | William Williams   | 1C   | Confirmed         
+37        | Ava Wilson         | 1D   | Confirmed         
+37        | Emma Moore         | 1E   | Confirmed         
+37        | Lucas Williams     | 1F   | Confirmed         
+37        | Michael Moore      | 2A   | Confirmed         
+37        | Mia Jackson        | 2B   | Confirmed         
+38        | Isabella Jones     | 1A   | Confirmed         
+38        | Emma Taylor        | 1B   | Confirmed         
+38        | Ava Wilson         | 1C   | Confirmed         
+38        | David Jackson      | 1D   | Confirmed         
+38        | Daniel Thomas      | 1E   | Confirmed         
+38        | Charlotte Wilson   | 1F   | Confirmed         
+39        | Emma Jackson       | 1A   | Confirmed         
+39        | Michael Jackson    | 1B   | Confirmed         
+39        | Isabella Jones     | 1C   | Confirmed         
+39        | Ava Jones          | 1D   | Confirmed         
+39        | Ethan Moore        | 1E   | Confirmed         
+39        | Isabella Miller    | 1F   | Confirmed         
+40        | William Smith      | 1A   | Confirmed         
+40        | William Thomas     | 1B   | Confirmed         
+40        | Michael Jackson    | 1C   | Confirmed         
+40        | Emma Martin        | 1D   | Confirmed         
+40        | Sophia Jackson     | 1E   | Confirmed         
+41        | Michael Williams   | 1A   | Confirmed         
+41        | William Williams   | 1B   | Confirmed         
+41        | Olivia Miller      | 1C   | Confirmed         
+41        | Isabella Wilson    | 1D   | Confirmed         
+41        | Ethan Thomas       | 1E   | Confirmed         
+41        | Michael Jackson    | 1F   | Confirmed         
+41        | Noah Jackson       | 2A   | Confirmed         
+41        | Lucas Taylor       | 2B   | Confirmed         
+41        | Sophia Smith       | 2C   | Confirmed         
+41        | James Anderson     | 2D   | Confirmed         
+41        | David Thomas       | 2E   | Confirmed         
+42        | William Brown      | 1A   | Confirmed         
+42        | Mia Wilson         | 1B   | Confirmed         
+42        | Emma Davis         | 1C   | Confirmed         
+42        | Olivia Garcia      | 1D   | Confirmed         
+42        | James Taylor       | 1E   | Confirmed         
+42        | David Thomas       | 1F   | Confirmed         
+42        | Charlotte Miller   | 2A   | Confirmed         
+42        | William Garcia     | 2B   | Confirmed         
+43        | Noah Williams      | 1A   | Confirmed         
+43        | Emma Miller        | 1B   | Confirmed         
+43        | Sophia Williams    | 1C   | Confirmed         
+43        | William Jackson    | 1D   | Confirmed         
+43        | Ava Garcia         | 1E   | Confirmed         
+44        | Olivia Thomas      | 1A   | Confirmed         
+44        | David Smith        | 1B   | Confirmed         
+45        | Emma Johnson       | 1A   | Confirmed         
+45        | Isabella Jones     | 1B   | Confirmed         
+45        | Isabella Williams  | 1C   | Confirmed         
+45        | Emma Jackson       | 1D   | Confirmed         
+45        | Michael Smith      | 1E   | Confirmed         
+46        | David Jackson      | 1A   | Confirmed         
+46        | James Wilson       | 1B   | Confirmed         
+46        | Olivia Smith       | 1C   | Confirmed         
+46        | Sophia Williams    | 1D   | Confirmed         
+46        | Isabella Thomas    | 1E   | Confirmed         
+47        | William Jones      | 1A   | Confirmed         
+47        | Michael Jackson    | 1B   | Confirmed         
+47        | Charlotte Garcia   | 1C   | Confirmed         
+47        | Ava Wilson         | 1D   | Confirmed         
+47        | Daniel Jackson     | 1E   | Confirmed         
+47        | Sophia Williams    | 1F   | Confirmed         
+47        | James Anderson     | 2A   | Confirmed         
+48        | Emma Martin        | 1A   | Confirmed         
+48        | Daniel Johnson     | 1B   | Confirmed         
+48        | Lucas Williams     | 1C   | Confirmed         
+48        | Ethan Taylor       | 1D   | Confirmed         
+48        | Isabella Williams  | 1E   | Confirmed         
+48        | James Anderson     | 1F   | Confirmed         
+50        | Emma Johnson       | 1A   | Confirmed         
+50        | Noah Jones         | 1B   | Confirmed         
+50        | William Wilson     | 1C   | Confirmed         
+50        | Charlotte Wilson   | 1D   | Confirmed         
+
+Total rows returned: 250
+
+
+======================================================================
+QUERY 3: Number of Flights per Airline
+======================================================================
+airline_name       | total_flights
+-------------------+--------------
+United Airlines    | 12           
+Delta Air Lines    | 11           
+JetBlue Airways    | 11           
+American Airlines  | 10           
+Southwest Airlines | 6            
+
+Total rows returned: 5
+
+
+======================================================================
+QUERY 4: Delayed and Cancelled Flights
+======================================================================
+flight_id | airline_name       | destination | date       | departure_time | status   
+----------+--------------------+-------------+------------+----------------+----------
+5         | American Airlines  | LAX         | 2026-12-01 | 18:00          | Delayed  
+16        | United Airlines    | ATL         | 2026-12-04 | 06:00          | Cancelled
+20        | Delta Air Lines    | IAH         | 2026-12-04 | 18:00          | Cancelled
+21        | United Airlines    | DEN         | 2026-12-05 | 06:00          | Delayed  
+24        | JetBlue Airways    | CLT         | 2026-12-05 | 15:00          | Delayed  
+27        | JetBlue Airways    | DFW         | 2026-12-06 | 09:00          | Delayed  
+28        | Southwest Airlines | MCO         | 2026-12-06 | 12:00          | Delayed  
+31        | United Airlines    | ORD         | 2026-12-07 | 06:00          | Delayed  
+37        | Delta Air Lines    | DFW         | 2026-12-08 | 09:00          | Delayed  
+49        | JetBlue Airways    | ORD         | 2026-12-10 | 15:00          | Cancelled
+
+Total rows returned: 10
+
+
+======================================================================
+QUERY 5: Aircraft Occupancy per Flight
+======================================================================
+flight_id | airline_name       | model       | capacity | booked_seats | occupancy_percent
+----------+--------------------+-------------+----------+--------------+------------------
+41        | JetBlue Airways    | Boeing 737  | 160      | 11           | 6.88             
+25        | American Airlines  | Airbus A321 | 190      | 12           | 6.32             
+22        | JetBlue Airways    | Airbus A320 | 150      | 9            | 6.0              
+37        | Delta Air Lines    | Airbus A320 | 150      | 8            | 5.33             
+42        | Southwest Airlines | Airbus A320 | 150      | 8            | 5.33             
+34        | American Airlines  | Boeing 737  | 160      | 8            | 5.0              
+19        | Delta Air Lines    | Airbus A320 | 150      | 7            | 4.67             
+47        | American Airlines  | Boeing 737  | 160      | 7            | 4.38             
+30        | United Airlines    | Airbus A321 | 190      | 8            | 4.21             
+10        | American Airlines  | Airbus A320 | 150      | 6            | 4.0              
+17        | Southwest Airlines | Airbus A320 | 150      | 6            | 4.0              
+36        | Delta Air Lines    | Airbus A320 | 150      | 6            | 4.0              
+48        | Delta Air Lines    | Airbus A320 | 150      | 6            | 4.0              
+2         | Southwest Airlines | Boeing 737  | 160      | 6            | 3.75             
+39        | American Airlines  | Boeing 737  | 160      | 6            | 3.75             
+23        | Delta Air Lines    | Airbus A321 | 190      | 7            | 3.68             
+13        | JetBlue Airways    | Airbus A320 | 150      | 5            | 3.33             
+43        | United Airlines    | Airbus A320 | 150      | 5            | 3.33             
+3         | Delta Air Lines    | Airbus A321 | 190      | 6            | 3.16             
+21        | United Airlines    | Airbus A321 | 190      | 6            | 3.16             
+28        | Southwest Airlines | Airbus A321 | 190      | 6            | 3.16             
+38        | United Airlines    | Airbus A321 | 190      | 6            | 3.16             
+15        | United Airlines    | Boeing 737  | 160      | 5            | 3.13             
+29        | JetBlue Airways    | Boeing 737  | 160      | 5            | 3.13             
+31        | United Airlines    | Boeing 737  | 160      | 5            | 3.13             
+40        | Southwest Airlines | Boeing 737  | 160      | 5            | 3.13             
+45        | American Airlines  | Boeing 737  | 160      | 5            | 3.13             
+6         | American Airlines  | Airbus A320 | 150      | 4            | 2.67             
+33        | United Airlines    | Airbus A320 | 150      | 4            | 2.67             
+7         | JetBlue Airways    | Airbus A321 | 190      | 5            | 2.63             
+9         | Delta Air Lines    | Airbus A321 | 190      | 5            | 2.63             
+27        | JetBlue Airways    | Airbus A321 | 190      | 5            | 2.63             
+46        | Delta Air Lines    | Airbus A321 | 190      | 5            | 2.63             
+11        | United Airlines    | Boeing 737  | 160      | 4            | 2.5              
+14        | JetBlue Airways    | Boeing 737  | 160      | 4            | 2.5              
+24        | JetBlue Airways    | Boeing 737  | 160      | 4            | 2.5              
+50        | Delta Air Lines    | Airbus A321 | 190      | 4            | 2.11             
+1         | American Airlines  | Boeing 737  | 160      | 3            | 1.88             
+5         | American Airlines  | Boeing 737  | 160      | 3            | 1.88             
+8         | United Airlines    | Boeing 737  | 160      | 3            | 1.88             
+18        | JetBlue Airways    | Boeing 737  | 160      | 3            | 1.88             
+32        | Southwest Airlines | Airbus A321 | 190      | 3            | 1.58             
+35        | United Airlines    | Airbus A321 | 190      | 3            | 1.58             
+4         | American Airlines  | Boeing 737  | 160      | 2            | 1.25             
+44        | Delta Air Lines    | Boeing 737  | 160      | 2            | 1.25             
+12        | United Airlines    | Airbus A321 | 190      | 2            | 1.05             
+26        | JetBlue Airways    | Airbus A321 | 190      | 2            | 1.05             
+
+Total rows returned: 47
