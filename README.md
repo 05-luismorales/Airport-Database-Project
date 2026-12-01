@@ -37,7 +37,7 @@ To execute the test queries:
 
 To launch the application:
 
-   python app.py
+* python app.py
 
 
 If the populated airport.db file is already provided,
