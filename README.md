@@ -10,7 +10,6 @@ The system uses a relational database and a Python command-line interface to ret
 * Airport\_ER\_Diagram.drawio: Editable ER diagram
 * Airport\_ER\_Diagram.png: Exported ER diagram
 * schema.sql: Database table definitions
-* create\_database.py: Database creation script
 * generate\_data.py: Sample data generation
 * airport.db: SQLite database
 * run\_tests.py: SQL query testing script
@@ -33,12 +32,12 @@ To populate a fresh database:
 
 To execute the test queries:
 
-&#x20;   python run\_tests.py
+   python run\_tests.py
 
 
 To launch the application:
 
-&#x20;   python app.py
+   python app.py
 
 
 If the populated airport.db file is already provided,
