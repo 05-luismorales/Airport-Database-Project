@@ -27,12 +27,12 @@ SQLite is included with Python through the sqlite3 module.
 Open a terminal in the project folder.
 
 To populate a fresh database:
-    python generate\_data.py
+* python generate\_data.py
 
 
 To execute the test queries:
 
-   python run\_tests.py
+* python run\_tests.py
 
 
 To launch the application:
